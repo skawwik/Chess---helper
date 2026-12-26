@@ -1,0 +1,16 @@
+ChessHelper 2.0: GPL-3.0. Исходный код поставляется без минификации,
+кроме сторонних библиотек в vendor/. Текст лицензии: Copying.txt.
+
+Stockfish.js npm 19.0.2, движок Stockfish 19 (lite и lite-single).
+Copyright 2026 Chess.com, LLC, Nathan Rugg; Stockfish authors and contributors.
+GPL-3.0: Copying.txt. Используются неизменённые JS и WASM из npm-пакета.
+Соответствующие исходники, сеть и инструкции сборки для этого релиза:
+https://github.com/nmrugg/stockfish.js/tree/v19.0.2
+https://github.com/nmrugg/stockfish.js/archive/refs/tags/v19.0.2.tar.gz
+Тег v19.0.2: 6ab3d63f7fe06d609b113f1caff2eac039542843.
+Оригинальный Stockfish: https://github.com/official-stockfish/Stockfish
+
+chess.js 1.4.0, Jeff Hlywa, BSD-2-Clause.
+Полный текст: vendor/chess.js.LICENSE.
+Исходники: https://github.com/jhlywa/chess.js/tree/v1.4.0
+Сборка без изменений логики: esbuild 0.25.12, ESM, minify.
